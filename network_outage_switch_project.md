@@ -107,4 +107,4 @@ impacted
 ## 🚀 Professional Development
 
 This project strengthens my networking and incident response skills,
-aligning with my CCNA studies and real-world IT support experience.
+aligning with my network studies and real-world IT support experience.
