@@ -20,9 +20,9 @@ accessible.
 
 ## 🎯 Objectives
 
--   Identify scope of outage\
--   Determine whether issue is local, network, or external\
--   Restore connectivity quickly\
+-   Identify the scope of the outage
+-   Determine whether the issue is local, network, or external
+-   Restore connectivity quickly
 -   Minimize business disruption
 
 ------------------------------------------------------------------------
@@ -31,7 +31,7 @@ accessible.
 
 ### 1. Scope Identification
 
--   Confirmed issue affected only Floor 3\
+-   Confirmed issue affected only Floor 3
 -   Other floors unaffected
 
 **Conclusion:** Issue isolated to a specific network segment
@@ -40,7 +40,7 @@ accessible.
 
 ### 2. Connectivity Testing
 
--   Users able to ping local resources\
+-   Users able to ping local resources
 -   External websites unreachable
 
 **Conclusion:** Internal network functioning, external connectivity
@@ -50,56 +50,56 @@ impacted
 
 ### 3. Infrastructure Check
 
--   Reviewed network devices for Floor 3\
--   Identified errors on network switch
+-   Reviewed network devices for Floor 3
+-   Identified errors on the network switch
 
 ------------------------------------------------------------------------
 
 ### 4. Resolution
 
--   Performed controlled restart of Floor 3 switch\
+-   Performed controlled restart of Floor 3 switch
 -   Monitored system for errors
 
 ------------------------------------------------------------------------
 
 ## ✅ Results
 
--   Switch errors cleared after restart\
--   External connectivity restored\
+-   Switch errors cleared after restart
+-   External connectivity restored
 -   Users confirmed internet access
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Skills Demonstrated
 
--   Network Troubleshooting\
--   Incident Response\
--   Infrastructure Diagnostics\
--   Root Cause Analysis\
+-   Network Troubleshooting
+-   Incident Response
+-   Infrastructure Diagnostics
+-   Root Cause Analysis
 -   Communication & Validation
 
 ------------------------------------------------------------------------
 
 ## 🔐 Concepts Applied
 
--   Network Segmentation\
--   Layered Troubleshooting\
+-   Network Segmentation
+-   Layered Troubleshooting
 -   Switch-Level Diagnostics
 
 ------------------------------------------------------------------------
 
 ## 📚 Tools Used
 
--   ServiceDesk Simulator\
+-   ServiceDesk Simulator
 -   Network Monitoring Interface
 
 ------------------------------------------------------------------------
 
 ## 💡 Key Takeaways
 
--   Local vs external connectivity helps isolate issues\
--   Switch failures can impact entire network segments\
--   Quick scope identification speeds resolution\
+-   Local vs external connectivity helps isolate issues
+-   Switch failures can impact entire network segments
+-   Quick scope identification speeds resolution
 -   Infrastructure troubleshooting is critical in outages
 
 ------------------------------------------------------------------------
